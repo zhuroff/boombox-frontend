@@ -17,6 +17,7 @@
       @onEmit="backupDataEmit"
     />
     <SyncAction @passSyncData="syncDataEmit" />
+    <PcloudConnect />
     <Button
       :label="localize('settings.logout')"
       @click="logout"
@@ -28,6 +29,7 @@
 <script setup lang="ts">
 import { Button } from '~shared/UI'
 import { SyncAction } from '~features/sync'
+import { PcloudConnect } from '~features/pcloud-connect'
 import { BackupActions } from '~features/backup'
 import { useUserApi, UserService } from '~entities/user'
 import { DatabaseService } from '~shared/api'

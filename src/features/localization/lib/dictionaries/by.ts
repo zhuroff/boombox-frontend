@@ -70,6 +70,7 @@ export const localesBY: LocaleDictionary = {
     showUsers: 'Паказаць усiх карыстальнікаў',
     createBackup: 'Стварыць бэкап',
     synchronize: 'Сінхранізаваць калекцыю',
+    connectPcloud: 'Падключыць pCloud',
     getBackups: 'Паказаць усе бэкапы',
     restoreBackup: 'Аднавіць бэкап',
     deleteBackup: 'Выдаліць бэкап',
@@ -80,7 +81,9 @@ export const localesBY: LocaleDictionary = {
       restoreBackupSuccess: 'Бэкап паспяхова аднавлены',
       restoreBackupError: 'Памылка пры аднавленні бэкапу',
       deleteBackupSuccess: 'Бэкап паспяхова выдалены',
-      deleteBackupError: 'Памылка пры выдаленні бэкапу'
+      deleteBackupError: 'Памылка пры выдаленні бэкапу',
+      connectPcloudSuccess: 'pCloud падключаны',
+      connectPcloudError: 'Не атрымалася падключыць pCloud'
     }
   },
   headings: {

@@ -112,6 +112,10 @@ const routes: Array<RouteRecordRaw> = [
     ]
   },
   {
+    path: '/oauth/pcloud/done',
+    component: () => import(/* webpackChunkName: 'oauth-pcloud-done' */ '~pages/oauth-pcloud-done/index.vue')
+  },
+  {
     path: '/settings',
     meta: { navLocaleKey: 'settings' },
     component: () => import(/* webpackChunkName: 'settings-page' */ '~pages/settings-page/index.vue')

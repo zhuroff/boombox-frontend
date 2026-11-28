@@ -73,6 +73,7 @@ export const localesEN: LocaleDictionary = {
     restoreBackup: 'Restore backup',
     deleteBackup: 'Delete backup',
     synchronize: 'Synchronize collection',
+    connectPcloud: 'Connect pCloud',
     logout: 'Logout',
     snackbar: {
       createBackupSuccess: 'Backup created successfully',
@@ -80,7 +81,9 @@ export const localesEN: LocaleDictionary = {
       restoreBackupSuccess: 'Backup restored successfully',
       restoreBackupError: 'Failed to restore backup',
       deleteBackupSuccess: 'Backup deleted successfully',
-      deleteBackupError: 'Failed to delete backup'
+      deleteBackupError: 'Failed to delete backup',
+      connectPcloudSuccess: 'pCloud connected',
+      connectPcloudError: 'Could not connect pCloud'
     }
   },
   headings: {
