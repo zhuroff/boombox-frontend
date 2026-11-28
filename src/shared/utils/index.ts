@@ -1,7 +1,15 @@
 import type { LocaleItem } from '../lib'
 
+const liveHost = () => {
+  if (typeof window !== 'undefined' && window.location.origin) {
+    return window.location.origin
+  }
+
+  return import.meta.env.VITE_LIVE_HOST
+}
+
 export const hostString = (pathname: string) => {
-  const host = import.meta.env.DEV ? import.meta.env.VITE_DEV_HOST : import.meta.env.VITE_LIVE_HOST
+  const host = import.meta.env.DEV ? import.meta.env.VITE_DEV_HOST : liveHost()
 
   return `${host}${pathname}`
 }
